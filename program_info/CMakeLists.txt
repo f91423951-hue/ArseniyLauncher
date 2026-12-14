@@ -12,7 +12,7 @@ set(Launcher_CommonName "ArseniyLauncher")
 set(Launcher_DisplayName "Арсений Лаунчер")
 set(Launcher_AppID "io.github.arseniylauncher.ArseniyLauncher")
 set(Launcher_Domain "arseniylauncher.local")
-set(Launcher_Git "https://github.com/ElyPrismLauncher/Launcher" CACHE STRING "Ссылка на исходный код форка (замените на свой репозиторий)")
+set(Launcher_Git "https://github.com/f91423951-hue/ArseniyLauncher" CACHE STRING "Ссылка на исходный код")
 
 set(Launcher_Name "${Launcher_CommonName}" PARENT_SCOPE)
 set(Launcher_DisplayName "${Launcher_DisplayName}" PARENT_SCOPE)
